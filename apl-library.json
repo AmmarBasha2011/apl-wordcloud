@@ -1,20 +1,20 @@
 {
-  "name": "wordcloud",
-  "package": "wordcloud",
-  "version": "1.0.0",
-  "title": "مكتبة wordcloud — مكتبة wordcloud للغة APL للغة APL",
-  "description": "مكتبة wordcloud للغة APL. كلمات عربية للغة APL تلف حزمة wordcloud.",
-  "entry": "wordcloud_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wordcloud"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wordcloud"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wordcloud"
+ "name": "wordcloud",
+ "package": "wordcloud",
+ "version": "1.0.0",
+ "title": "مكتبة wordcloud للغة APL",
+ "description": "مكتبة wordcloud للغة APL. كلمات عربية للغة APL تلف حزمة wordcloud.",
+ "entry": "wordcloud_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wordcloud"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wordcloud"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wordcloud"
 }
